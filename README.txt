@@ -8,9 +8,14 @@ Follow the below steps to download the simulation framework.
 
  a. Download the pre-built simulation models using git from the location https://github.com/ssbehera-ncsu/PhD_Ckpt.
 
- b. Our simulations are run using python3.6 or above version. For that, we need to install the following python dependency
+ b. Our simulations are run using python3.6 or above version. Please make sure python is installed. The following packages
+    are also required to run the simulations.
     packages: simpy[4.0.1], pickle, pandas[1.1.5], numpy[1.20.2], matplotlib[3.1.0], scipy[1.1.0], openopt[0.5629],
     and seaborn[0.11.1].
+
+    Please follow below instructions to install the dependency packages.
+    i. cd PhD_Ckpt
+    ii. pip3.6 install -r requirements.txt 
 
  c. As there are five simulation models, we have five directories in the repository, namely B, M1, M2, P1, and P2. Further,
     each directory contains another directory, namely accuracy. That means each directory, created for a specfic
