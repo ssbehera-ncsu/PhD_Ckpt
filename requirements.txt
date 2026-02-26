@@ -1,0 +1,8 @@
+simpy==4.0.1
+pickle5  # Note: pickle is part of the standard library; use 'pickle5' if backporting
+pandas==1.1.5
+numpy==1.20.2
+matplotlib==3.1.0
+scipy==1.1.0
+openopt==0.5629
+seaborn==0.11.1
