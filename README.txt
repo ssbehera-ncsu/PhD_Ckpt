@@ -6,7 +6,7 @@ Download
 ========
 Follow the below steps to download the simulation framework.
 
- a. Download the pre-built simulation models using git from the location https://github.com/ssbehera-ncsu/sc21artifacts.git.
+ a. Download the pre-built simulation models using git from the location https://github.com/ssbehera-ncsu/PhD_Ckpt.
 
  b. Our simulations are run using python3.6 or above version. For that, we need to install the following python dependency
     packages: simpy[4.0.1], pickle, pandas[1.1.5], numpy[1.20.2], matplotlib[3.1.0], scipy[1.1.0], openopt[0.5629],
